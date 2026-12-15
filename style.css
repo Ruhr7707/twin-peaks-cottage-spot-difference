@@ -1,0 +1,30 @@
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:linear-gradient(160deg,#1d2b53,#3a2b5c 55%,#7a3b5e);color:#fff8ec;min-height:100vh}
+header{display:flex;align-items:center;gap:18px;padding:16px 26px 8px;flex-wrap:wrap}
+h1{font-size:30px;margin:0;letter-spacing:.5px}h1 span{color:#ffd166}
+.sub{opacity:.85;font-style:italic}
+.hud{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 16px;font-size:17px}
+.pill b{color:#ffd166}
+main{padding:10px 22px 22px}
+.boards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.board{background:#fff8ec;border-radius:16px;padding:10px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.board h2{color:#3a2b5c;margin:2px 6px 8px;font-size:18px;display:flex;justify-content:space-between}
+.board h2 em{color:#b3541e;font-style:normal}
+svg.scene{width:100%;height:auto;display:block;border-radius:10px;cursor:crosshair}
+.controls{display:flex;gap:12px;align-items:center;margin-top:16px;flex-wrap:wrap}
+button{font:inherit;font-size:17px;border:0;border-radius:999px;padding:10px 22px;cursor:pointer;background:#ffd166;color:#3a2b5c;font-weight:bold;box-shadow:0 4px 0 #b3541e}
+button:active{transform:translateY(3px);box-shadow:0 1px 0 #b3541e}
+button.ghost{background:rgba(255,255,255,.15);color:#fff8ec;box-shadow:none;border:1px solid rgba(255,255,255,.4)}
+button:disabled{opacity:.45;cursor:default}
+.dots{display:flex;gap:7px;margin-left:auto}
+.dot{width:15px;height:15px;border-radius:50%;border:2px solid #ffd166;background:transparent}
+.dot.on{background:#ffd166}
+#msg{font-size:19px;min-height:26px}
+.shake{animation:sh .35s}@keyframes sh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.marker{fill:none;stroke:#e63946;stroke-width:6;filter:drop-shadow(0 0 4px #fff)}
+.hintring{fill:none;stroke:#118ab2;stroke-width:6;stroke-dasharray:10 8;animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.wrong{fill:none;stroke:#555;stroke-width:5}
+dialog{border:0;border-radius:20px;padding:30px 40px;text-align:center;background:#fff8ec;color:#3a2b5c;font-family:inherit;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+dialog h2{font-size:34px;margin:0 0 8px}dialog p{font-size:19px}
+@media(max-width:900px){.boards{grid-template-columns:1fr}}
